@@ -1,2 +1,23 @@
-# AI-Powered-Human-and-Animal-Detection-
-Real-time Human and Animal Detection &amp; Tracking system built with Python, OpenCV, and YOLOv8. Detects, tracks, and identifies animals and humans in videos using AI-powered computer vision techniques.
+# AI-Powered Human and Animal Detection & Tracking Using YOLOv8
+
+## Overview
+This project uses YOLOv8 and OpenCV to detect and track humans and animals in videos.
+
+## Features
+- Real-time human detection
+- Real-time animal detection
+- Object tracking with unique IDs
+- Bounding box visualization
+- Animal type identification
+- Video analysis using AI
+
+## Technologies Used
+- Python
+- OpenCV
+- YOLOv8
+- Computer Vision
+
+## Installation
+
+```bash
+pip install ultralytics opencv-python
